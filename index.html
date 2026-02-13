@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Amor ❤️</title>
+<style>
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background: linear-gradient(to bottom, #1a001a, #330033);
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+#inicio {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+h1 {
+    font-size: 3em;
+    animation: brillo 2s infinite alternate;
+}
+
+@keyframes brillo {
+    from { text-shadow: 0 0 10px #ff66cc; }
+    to { text-shadow: 0 0 25px #ff99ff; }
+}
+
+#contenido {
+    display: none;
+    padding: 40px 20px;
+    max-width: 800px;
+    margin: auto;
+    animation: aparecer 2s ease-in-out;
+}
+
+@keyframes aparecer {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.final {
+    margin-top: 50px;
+    font-size: 1.8em;
+    font-weight: bold;
+}
+</style>
+</head>
+<body>
+
+<div id="inicio" onclick="mostrarContenido()">
+    <h1>Mi amor ❤️</h1>
+    <p>Da clic aquí...</p>
+</div>
+
+<div id="contenido">
+    <p><strong>Desde el 10/05/2008…<br>El día en que nuestras historias se cruzaron ❤️</strong></p>
+
+    <p>
+    Esa dulzura que no empalaga, pero deja huella.<br><br>
+
+    Si yo pudiera describirte como parte de una historia, diría que llegaste como una línea inesperada en medio de una página en blanco.<br><br>
+
+    Una línea que no pide nada, pero que cambia el sentido de todo. Una línea que no se lee con los ojos, sino con el alma.<br><br>
+
+    No sé qué serás en mi vida, no sé si eres un comienzo, un capítulo o solo un poema breve.<br><br>
+
+    Pero sí sé que lo que siento cuando apareces no es pequeño. Y eso te convierte en algo importante.<br><br>
+
+    Así que esto es lo que quería decirte:<br><br>
+
+    Que tu forma de llegar me tocó en un lugar donde pensé que ya no quedaban ecos.<br>
+    Y que, sin proponértelo, despertaste algo bonito. Algo que todavía estoy aprendiendo a nombrar.<br><br>
+
+    <strong>¡Te amo! ❤️</strong>
+    </p>
+
+    <div class="final">
+        Por más tiempo a tu lado…<br>
+        Feliz San Valentín ❤️
+    </div>
+</div>
+
+<iframe id="musica" width="0" height="0"
+src=""
+frameborder="0" allow="autoplay"></iframe>
+
+<script>
+function mostrarContenido() {
+    document.getElementById("inicio").style.display = "none";
+    document.getElementById("contenido").style.display = "block";
+    document.getElementById("musica").src =
+    "https://www.youtube.com/embed/DyJZ7hJq6vE?autoplay=1&loop=1";
+}
+</script>
+
+</body>
+</html>
